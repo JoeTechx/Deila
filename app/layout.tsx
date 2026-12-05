@@ -10,7 +10,13 @@ const inter = Inter({
 
 // Set NEXT_PUBLIC_SITE_URL in your hosting env (e.g. https://deila.org).
 // Social platforms need absolute image URLs, and this is what makes them absolute.
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://deila.org'
+const siteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL ||
+  (process.env.VERCEL_PROJECT_PRODUCTION_URL
+    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+    : process.env.VERCEL_URL
+      ? `https://${process.env.VERCEL_URL}`
+      : 'https://deila.org')
 
 const title = 'DEILA — DASAYO Entrepreneurship Innovation Leadership Academy'
 const description =
@@ -34,6 +40,7 @@ export const metadata: Metadata = {
         url: '/og-image.png',
         width: 1200,
         height: 630,
+        type: 'image/png',
         alt: 'DEILA — DASAYO Entrepreneurship Innovation Leadership Academy',
       },
     ],

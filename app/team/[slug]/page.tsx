@@ -22,9 +22,18 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: `${member.name} — DEILA Team`,
     description: member.shortSummary,
     openGraph: {
+      type: 'profile',
+      url: `/team/${member.slug}`,
+      siteName: 'DEILA',
       title: `${member.name} — DEILA Team`,
       description: member.shortSummary,
       images: [{ url: member.photo }],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: `${member.name} — DEILA Team`,
+      description: member.shortSummary,
+      images: [member.photo],
     },
   }
 }
