@@ -91,6 +91,8 @@ const POSES: Record<string, Pose> = {
   philosophy: { x: 0.55,  y: -0.1,  s: 0.36, z: -1, rx: 0.2,   ry: TAU * 3 - 0.45, rz: 0.03,  o: 0.32, h: 0 },
   approach:   { x: 0,     y: 0,     s: 0.95, z: -4, rx: -0.15, ry: TAU * 3 + 0.5,  rz: 0,     o: 0.32, h: 0 },
   webinars:   { x: 0,     y: 0,     s: 1,    z: -6, rx: 0.2,   ry: TAU * 3.9,      rz: 0,     o: 0.22, h: 0 },
+  founders:   { x: 0,     y: 0,     s: 0.9,  z: -5, rx: 0.12,  ry: TAU * 3.95,     rz: 0,     o: 0.22, h: 0 },
+  team:       { x: 0,     y: 0,     s: 0.85, z: -4, rx: 0.08,  ry: TAU * 3.98,     rz: 0,     o: 0.28, h: 0 },
   join:       { x: 0,     y: 0,     s: 0.8,  z: -3, rx: 0.05,  ry: TAU * 4,        rz: 0,     o: 0.38, h: 0 },
 }
 const KEYS = Object.keys(POSES.hero) as (keyof Pose)[]

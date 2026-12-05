@@ -17,6 +17,7 @@ const footerLinks: { title: string; from: RevealFrom; links: { label: string; hr
       { label: 'Our Philosophy', href: '#philosophy' },
       { label: 'Our Approach', href: '#approach' },
       { label: 'Meet the Founders', href: '/founder' },
+      { label: 'Meet the Team', href: '/team' },
     ],
   },
   {

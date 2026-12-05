@@ -15,6 +15,7 @@ const navLinks = [
   // { label: 'Vision & Mission', href: '#vision' },
   { label: 'Webinars', href: '#webinars' },
   { label: 'Founders', href: '/founder' },
+  { label: 'Team', href: '/team' },
   // { label: 'Philosophy', href: '#philosophy' },
   { label: 'Join Us', href: '#join' },
 ]
@@ -87,7 +88,7 @@ export default function Navbar() {
 
   const isLinkActive = (href: string) => {
     if (href.startsWith('/')) {
-      return pathname === href
+      return pathname === href || pathname.startsWith(`${href}/`)
     }
     return pathname === '/' && active === href
   }
